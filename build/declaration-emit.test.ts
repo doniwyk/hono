@@ -48,4 +48,10 @@ describe('published declarations', () => {
     expect(result.stdout + result.stderr).toBe('')
     expect(result.status).toBe(0)
   })
+
+  it('apply the module augmentation of hono/jwk under NodeNext', { timeout: 30_000 }, () => {
+    const result = compileFixture('module-augmentation-jwk')
+    expect(result.stdout + result.stderr).toBe('')
+    expect(result.status).toBe(0)
+  })
 })
